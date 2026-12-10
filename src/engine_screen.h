@@ -14,6 +14,7 @@
 #include "sample_screen.h"
 #include "sculptures.h"
 #include "sample_draw.h"
+#include "drum_map.h"   /* the engine's drum voices for Melodee, or "" (tools/build.py) */
 #include <time.h>
 
 #define SCR_BG 0x000000u

@@ -6,6 +6,15 @@ the preset's name, a sculpture that moves with what the engine plays, and the th
 
 Who made each engine: [NOTICE.md](NOTICE.md).
 
+## Engines
+
+27 plug-ins: Amino, Aphex, Braids, Chordism, CS-1, Dexed, DRUM-X, Elixir Kit, FM-106, FMini-1, Fizzik, Guru-600,
+Hera, Hortator Kit, HUSH ONE, K-WASUB, K-WASUB Kit, KrautDrums, MONO2K, OberVave, Plaits, Prophet, S1Vave, Simian,
+Sophie, Tenebrae, Weird Dreams. The drum engines (DRUM-X, Elixir Kit, Hortator Kit, K-WASUB Kit, Sophie) carry their
+voice map, so a PLUGIN track on them plays its pads as Drums.
+
+Not built yet: Frodhes (made with inMusic's MPC SDK, not the Open MPC wrapper: its page needs its own glue).
+
 ## The page
 
 | Control | Does |
@@ -46,8 +55,8 @@ c++ -std=c++17 -O2 -Ithird_party/sample-plugin-sdk/include -Ithird_party/sample-
 build/engine-preview "$PWD/build/host/Plugins/OberVave/obervave.so" out 0 48 55 60 64
 ```
 
-`out/` then holds one PNG every 100 ms while the chord plays and after it is let go. Move engines ship as Linux
-libraries only, so `--host` builds the FM-1 engines and Sophie.
+`out/` then holds one PNG every 100 ms while the chord plays and after it is let go. Aphex, Braids, Dexed, Hera and
+Plaits ship as their authors' Linux libraries, so `--host` does not build those five.
 
 Every sculpture on its own, without an engine:
 
