@@ -1,0 +1,6 @@
+[submodule "upstream/rhythmer-os"]
+	path = upstream/rhythmer-os
+	url = https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os
+[submodule "third_party/sample-plugin-sdk"]
+	path = third_party/sample-plugin-sdk
+	url = https://github.com/keremimo/sample-plugin-sdk

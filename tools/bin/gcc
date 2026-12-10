@@ -1,0 +1,9 @@
+#!/bin/sh
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Kerem Kilic (Ellic Studio)
+# The upstream checks build small Mac test programs with "gcc"; drop the GNU-only linker flags the Mac's cc refuses.
+for a in "$@"; do
+    shift
+    case "$a" in -Wl,--gc-sections|-Wl,--no-undefined) ;; *) set -- "$@" "$a" ;; esac
+done
+exec cc -include "$(dirname "$0")/../../src/host_compat.h" "$@"
