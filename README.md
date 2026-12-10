@@ -67,3 +67,11 @@ cc -O2 -Isrc tools/sculpt_sheet.c -lz -lm -o build/sculpt-sheet && mkdir -p out 
 ## Licence
 
 AGPL-3.0-only ([LICENSE](LICENSE)). Each engine keeps its own licence (GPL-3.0 or MIT), in its plug-in folder.
+
+## Release zip
+
+    python3 tools/build.py && python3 tools/package.py v0.1.0
+
+`dist/melodee-sample-engines-v0.1.0-mpc-sample.zip` holds one folder, `Melodee Sample Engines`, with all 27
+plug-ins. Upload it on Melodee's web page (http://melodee.local, Plug-ins), or unzip it into `Melodee/Plugins` on
+the card.
